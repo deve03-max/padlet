@@ -179,6 +179,10 @@ export default function Board() {
         )}
       </main>
 
+      <footer className="px-4 pb-6 text-center text-xs text-slate-400">
+        00000
+      </footer>
+
       <FloatingActionButton onClick={() => setFormOpen(true)} />
       <MemoFormModal
         open={formOpen}
